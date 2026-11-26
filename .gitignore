@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# API keys and secrets
+.env
+.env.*
+
+# Vector database
+data/FAISS_INDEX/
+
+# VS Code
+.vscode/
+
+# Other
+.DS_Store
